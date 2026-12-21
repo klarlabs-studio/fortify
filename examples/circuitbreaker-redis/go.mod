@@ -1,6 +1,8 @@
 module go.klarlabs.de/fortify/examples/circuitbreaker-redis
 
-go 1.25.0
+go 1.26.0
+
+toolchain go1.26.12
 
 require (
 	github.com/redis/go-redis/v9 v9.7.3
