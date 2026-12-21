@@ -1,6 +1,8 @@
 module go.klarlabs.de/fortify/examples/eino
 
-go 1.25.0
+go 1.26.0
+
+toolchain go1.26.12
 
 require go.klarlabs.de/fortify v0.0.0
 
